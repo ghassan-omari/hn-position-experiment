@@ -1,0 +1,8 @@
+#recorded data: large, rebuilt from the API, never published
+/data
+/.venv
+__pycache__
+.pytest_cache/
+/.env
+*.duckdb
+/notes.md
